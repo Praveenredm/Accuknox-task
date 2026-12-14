@@ -1,0 +1,6 @@
+- Most Complex Database Code in This Project:
+  sql/schema.sql (and query/upsert logic in src/database.py)
+  Features: Normalized multi-table relational schema with foreign keys and
+  ON DELETE CASCADE, CHECK constraints, composite primary keys, B-tree indexes,
+  AFTER UPDATE triggers, and analytical SQL views using CTEs, GROUP_CONCAT, and
+  SQL window functions (AVG() OVER (), RANK() OVER ()).

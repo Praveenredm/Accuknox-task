@@ -1,0 +1,8 @@
+- Most Complex Python Code in This Project:
+  src/database.py (and src/task2_students.py for analytics & visualization)
+
+  Features: Context-managed atomic SQLite transactions, normalized many-to-many
+  upserts, ON CONFLICT DO UPDATE clauses, dataclass domain models, audit logging,
+  and parameterized analytical queries.
+
+  
